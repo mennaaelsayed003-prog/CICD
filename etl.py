@@ -9,3 +9,5 @@ df ["salary_after_tax"]=df['salary']*0.9
 df.to_csv("output.csv", index=False)
 print("ETL process completed successfully. Data saved to output.csv")
 
+
+
